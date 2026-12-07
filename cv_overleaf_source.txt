@@ -1,7 +1,7 @@
 % !TEX program = xelatex
 \documentclass[11pt]{article}
 
-\usepackage[a4paper,margin=0.82in,top=0.35in,bottom=0.35in]{geometry}
+\usepackage[a4paper,margin=0.75in,top=0.35in,bottom=0.35in]{geometry}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -17,6 +17,9 @@
 \fi
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\interlinepenalty=10000
+\newcommand{\doilink}[1]{\href{https://doi.org/#1}{\mbox{https://doi.org/}\nolinkurl{#1}}}
 \usepackage{microtype}
 \usepackage{titlesec}
 \usepackage{setspace}
@@ -100,46 +103,45 @@ Viral hepatitis elimination; immunization policy; adult vaccination; epidemic in
     \item Executed quarantine, rapid testing, and vaccine-distribution functions during the H1N1 epidemic response.
 \end{itemize}
 
-\newpage
 
 \cvsection{Publications}
 \pubyear{2026}
 \begin{itemize}
-    \item \href{https://doi.org/10.1111/jvh.70281}{\textbf{Kwon, S. L.}, Kang, S.-K., Koh, D., Lee, C. H., Kim, I. H., Lee, H., \& Park, H. (2026). Stage-specific factors associated with hepatitis B and C screening and treatment behaviours in South Korea: A population-based face-to-face survey. \textit{Journal of Viral Hepatitis}, 34, e70281.}
-    \item \href{https://doi.org/10.1080/14760584.2026.2771732}{Agampodi, S., Sahastrabuddhe, S., \textbf{Kwon, L.}, MacFarlane, R., Yamamoto, N., \& Kim, J. (2026). Strengthening adult immunization policy in the Asia-Pacific: Regional alignment and global engagement from an APEC side event. \textit{Expert Review of Vaccines}, 25(1), 2771732.}
-    \item \href{https://www.sciencedirect.com/science/article/pii/S1876201826002662}{\textbf{Kwon, S. L.}, Shin, N., \& Park, C.-B. (2026). Adolescent suicide in South Korea: A sex-specific reversal and the need for targeted prevention policy. \textit{Asian Journal of Psychiatry}, 123, 105093.}
-    \item \href{https://ojs.wpro.who.int/ojs/index.php/wpsar/article/view/1368}{\textbf{Kwon, S. L.}, Kang, S.-K., Lee, J., Lee, G., \& Lee, H. (2026). Maintaining infectious disease surveillance during a national IT outage: lessons from the Republic of Korea's 2025 data centre fire. \textit{Western Pacific Surveillance and Response Journal}, 16(5).}
-    \item \href{https://doi.org/10.56786/PHWR.2026.19.28.2}{Kang, S.-K., \textbf{Kwon, S. L.}, Yu, J., Yang, S., Lee, H., Koh, D., Jang, H., \& Lee, H. (2026). Results of the National Health Screening Program for Hepatitis C among 56-year-olds, Republic of Korea, 2025. \textit{Public Health Weekly Report}, 19(28), 1148--1167.}
+    \item \textbf{Kwon, S. L.}, Kang, S.-K., Koh, D., Lee, C. H., Kim, I. H., Lee, H., \& Park, H. (2026). Stage-specific factors associated with hepatitis B and C screening and treatment behaviours in South Korea: A population-based face-to-face survey. \textit{Journal of Viral Hepatitis}, 34, e70281. \doilink{10.1111/jvh.70281}
+    \item Agampodi, S., Sahastrabuddhe, S., \textbf{Kwon, L.}, MacFarlane, R., Yamamoto, N., \& Kim, J. (2026). Strengthening adult immunization policy in the Asia-Pacific: Regional alignment and global engagement from an APEC side event. \textit{Expert Review of Vaccines}, 25(1), 2771732. \doilink{10.1080/14760584.2026.2771732}
+    \item \textbf{Kwon, S. L.}, Shin, N., \& Park, C.-B. (2026). Adolescent suicide in South Korea: A sex-specific reversal and the need for targeted prevention policy. \textit{Asian Journal of Psychiatry}, 123, 105093. \doilink{10.1016/j.ajp.2026.105093}
+    \item \textbf{Kwon, S. L.}, Kang, S.-K., Lee, J., Lee, G., \& Lee, H. (2026). Maintaining infectious disease surveillance during a national IT outage: lessons from the Republic of Korea's 2025 data centre fire. \textit{Western Pacific Surveillance and Response Journal}, 16(5). \doilink{10.5365/wpsar.2025.16.5.1368}
+    \item Kang, S.-K., \textbf{Kwon, S. L.}, Yu, J., Yang, S., Lee, H., Koh, D., Jang, H., \& Lee, H. (2026). Results of the National Health Screening Program for Hepatitis C among 56-year-olds, Republic of Korea, 2025. \textit{Public Health Weekly Report}, 19(28), 1148--1167. \doilink{10.56786/PHWR.2026.19.28.2}
 \end{itemize}
 
 \pubyear{2025}
 \begin{itemize}
-    \item \href{https://doi.org/10.1080/21645515.2025.2588868}{\textbf{Kwon, S. L.}, \& Choi, S. W. (2025). Vaccination in the shadow of uncertainty: Exploring the links between government trust and COVID-19 vaccine acceptance. \textit{Human Vaccines \& Immunotherapeutics}, 21(1).}
-    \item \href{https://doi.org/10.1111/irv.70117}{Kim, A. R., Achanwanga, C., Do, H. N., Jang, E. Y., Nam, Y., Cho, S., Kim, T., Jeong, H. S., Rhie, G. E., Oh, K., \textbf{Kwon, S. L.}, Lee, S., Lee, J., \& Ryu, S. (2025). Seroprevalence trends of antibodies to SARS-CoV-2 in South Korea, 2021--2022: A repeated cross-sectional study. \textit{Influenza and Other Respiratory Viruses}, 19(6), e70117.}
-    \item \href{https://neweng-phwr.inforang.com/journal/view.html?pn=vol&uid=1013&vmd=Full}{Kang, S. K., \textbf{Kwon, S. L.}, et al. (2025). Trends and epidemiological characteristics of acute hepatitis B among foreign nationals in the Republic of Korea, 2014--2024. \textit{Public Health Weekly Report}, 18(44).}
-    \item \href{https://doi.org/10.1016/j.vaccine.2025.126852}{Kim, S. Y., Song, M., \& \textbf{Kwon, S. L.} (2025). Impact of caregiver vaccination status on child influenza vaccination hesitancy. \textit{Vaccine}, 49, 126852.}
-    \item \href{https://doi.org/10.1016/j.jvacx.2025.100642}{Kim, S. Y., Jeong, H. J., Ko, H., \textbf{Kwon, S. L.}, \& Lee, D. (2025). Strengthening national immunization program governance. \textit{Vaccine: X}, 24.}
+    \item \textbf{Kwon, S. L.}, \& Choi, S. W. (2025). Vaccination in the shadow of uncertainty: Exploring the links between government trust and COVID-19 vaccine acceptance. \textit{Human Vaccines \& Immunotherapeutics}, 21(1). \doilink{10.1080/21645515.2025.2588868}
+    \item Kim, A. R., Achanwanga, C., Do, H. N., Jang, E. Y., Nam, Y., Cho, S., Kim, T., Jeong, H. S., Rhie, G. E., Oh, K., \textbf{Kwon, S. L.}, Lee, S., Lee, J., \& Ryu, S. (2025). Seroprevalence trends of antibodies to SARS-CoV-2 in South Korea, 2021--2022: A repeated cross-sectional study. \textit{Influenza and Other Respiratory Viruses}, 19(6), e70117. \doilink{10.1111/irv.70117}
+    \item Kang, S. K., \textbf{Kwon, S. L.}, et al. (2025). Trends and epidemiological characteristics of acute hepatitis B among foreign nationals in the Republic of Korea, 2014--2024. \textit{Public Health Weekly Report}, 18(44). \doilink{10.56786/PHWR.2025.18.44.1}
+    \item Kim, S. Y., Song, M., \& \textbf{Kwon, S. L.} (2025). Impact of caregiver vaccination status on child influenza vaccination hesitancy. \textit{Vaccine}, 49, 126852. \doilink{10.1016/j.vaccine.2025.126852}
+    \item Kim, S. Y., Jeong, H. J., Ko, H., \textbf{Kwon, S. L.}, \& Lee, D. (2025). Strengthening national immunization program governance. \textit{Vaccine: X}, 24. \doilink{10.1016/j.jvacx.2025.100642}
 \end{itemize}
 
 \pubyear{2024}
 \begin{itemize}
-    \item \href{https://doi.org/10.1080/21645515.2024.2346966}{\textbf{Kwon, S. L.}, Kim, S. Y., Song, M., et al. (2024). Assessing the determinants of influenza and COVID-19 vaccine co-administration decisions in the elderly. \textit{Human Vaccines \& Immunotherapeutics}, 20(1).}
-    \item \href{https://doi.org/10.3346/jkms.2024.39.e235}{\textbf{Kwon, S. L.}, Song, M., Lee, W., et al. (2024). First nationwide Mpox vaccination program in the Republic of Korea: Implications for an enhanced public health response. \textit{Journal of Korean Medical Science}, 39(32).}
-    \item \href{https://doi.org/10.3346/jkms.2024.39.e119}{Kim, J., Song, M., Ahn, S., \& \textbf{Kwon, S. L.} (2024). Twenty years of progress and the way forward: Immunization registry information system in Korea. \textit{Journal of Korean Medical Science}, 39(12).}
-    \item \href{https://doi.org/10.4178/epih.e2024040}{Cho, J., Kim, E. M., Kim, J., Shin, J.-Y., Kim, E. H., Park, J. H., \textbf{Kwon, S. L.}, Kwon, G.-Y., Shin, S.-A., \& Kim, J. (2024). Effect of the human papillomavirus vaccine on the risk of genital warts: a nationwide cohort study of Korean adolescent girls. \textit{Epidemiology and Health}, 46, e2024040.}
+    \item \textbf{Kwon, S. L.}, Kim, S. Y., Song, M., et al. (2024). Assessing the determinants of influenza and COVID-19 vaccine co-administration decisions in the elderly. \textit{Human Vaccines \& Immunotherapeutics}, 20(1). \doilink{10.1080/21645515.2024.2346966}
+    \item \textbf{Kwon, S. L.}, Song, M., Lee, W., et al. (2024). First nationwide Mpox vaccination program in the Republic of Korea: Implications for an enhanced public health response. \textit{Journal of Korean Medical Science}, 39(32). \doilink{10.3346/jkms.2024.39.e235}
+    \item Kim, J., Song, M., Ahn, S., \& \textbf{Kwon, S. L.} (2024). Twenty years of progress and the way forward: Immunization registry information system in Korea. \textit{Journal of Korean Medical Science}, 39(12). \doilink{10.3346/jkms.2024.39.e119}
+    \item Cho, J., Kim, E. M., Kim, J., Shin, J.-Y., Kim, E. H., Park, J. H., \textbf{Kwon, S. L.}, Kwon, G.-Y., Shin, S.-A., \& Kim, J. (2024). Effect of the human papillomavirus vaccine on the risk of genital warts: a nationwide cohort study of Korean adolescent girls. \textit{Epidemiology and Health}, 46, e2024040. \doilink{10.4178/epih.e2024040}
 \end{itemize}
 
 \pubyear{2023}
 \begin{itemize}
-    \item \href{https://doi.org/10.1111/irv.13113}{\textbf{Kwon, S. L.}, \& Kim, B. I. (2023). How COVID-19 shifted the seasonal flu in Korea. \textit{Influenza and Other Respiratory Viruses}, 17(3).}
-    \item \href{https://doi.org/10.24171/j.phrp.2023.0182}{Lee, J., \textbf{Kwon, S. L.}, Park, J., et al. (2023). JYNNEOS vaccine safety monitoring in the Republic of Korea, 2022. \textit{Osong Public Health and Research Perspectives}, 14(5).}
-    \item \href{https://doi.org/10.1016/j.vaccine.2023.04.038}{Kim, S. J., \textbf{Kwon, S. L.}, Lee, J. Y., et al. (2023). Why school is crucial to increase vaccination coverage for children. \textit{Vaccine}, 41(21).}
+    \item \textbf{Kwon, S. L.}, \& Kim, B. I. (2023). How COVID-19 shifted the seasonal flu in Korea. \textit{Influenza and Other Respiratory Viruses}, 17(3). \doilink{10.1111/irv.13113}
+    \item Lee, J., \textbf{Kwon, S. L.}, Park, J., et al. (2023). JYNNEOS vaccine safety monitoring in the Republic of Korea, 2022. \textit{Osong Public Health and Research Perspectives}, 14(5). \doilink{10.24171/j.phrp.2023.0182}
+    \item Kim, S. J., \textbf{Kwon, S. L.}, Lee, J. Y., et al. (2023). Why school is crucial to increase vaccination coverage for children. \textit{Vaccine}, 41(21). \doilink{10.1016/j.vaccine.2023.04.038}
 \end{itemize}
 
 \pubyear{2021--2022}
 \begin{itemize}
-    \item \href{https://doi.org/10.3346/jkms.2022.37.e239}{\textbf{Kwon, S. L.}, Ban, S., Shin, J., et al. (2022). Monkeypox vaccination in the Republic of Korea. \textit{Journal of Korean Medical Science}, 37(29).}
-    \item \href{https://doi.org/10.1016/j.hlpt.2022.100601}{\textbf{Kwon, S. L.}, \& Oh, J. (2022). COVID-19 vaccination program in South Korea: A long journey toward a new normal. \textit{Health Policy and Technology}, 11(2).}
+    \item \textbf{Kwon, S. L.}, Ban, S., Shin, J., et al. (2022). Monkeypox vaccination in the Republic of Korea. \textit{Journal of Korean Medical Science}, 37(29). \doilink{10.3346/jkms.2022.37.e239}
+    \item \textbf{Kwon, S. L.}, \& Oh, J. (2022). COVID-19 vaccination program in South Korea: A long journey toward a new normal. \textit{Health Policy and Technology}, 11(2). \doilink{10.1016/j.hlpt.2022.100601}
 \end{itemize}
 
 \cvsection{Invited Presentations and Lectures}
